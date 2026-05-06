@@ -1,6 +1,6 @@
 # Pilgrim Reimagined
 
-A mock headless storefront demo built to pitch DevX AI Labs to **Pilgrim India** for a stock-Shopify → headless rebuild. Pilgrim's live site (`discoverpilgrim.com`) ships ~1.9 MB of Liquid HTML with `cache-control: private, no-store` — every visitor triggers a full origin render. This demo shows what their storefront could feel like instead.
+A mock headless storefront demo  for a stock-Shopify → headless rebuild. Pilgrim's live site (`discoverpilgrim.com`) ships ~1.9 MB of Liquid HTML with `cache-control: private, no-store` — every visitor triggers a full origin render. This demo shows what their storefront could feel like instead.
 
 The architecture mirrors the avimee-website headless build and uses real Pilgrim product images, names, and prices so a stakeholder demo lands.
 
