@@ -1,0 +1,154 @@
+[
+  {
+    "id": "1",
+    "slug": "french-red-vine-supermelt-cleansing-balm",
+    "title": "French Red Vine Supermelt Cleansing Balm",
+    "price": 299,
+    "mrp": 525,
+    "category": "Skin",
+    "tags": ["Cleansing Balm", "Anti-Ageing", "All Skin Types"],
+    "shortDesc": "Melts away makeup, SPF, and impurities in seconds. Leaves skin soft, hydrated, and radiant — not stripped.",
+    "description": "Enjoy the ultimate cleansing experience with the French Red Vine Supermelt Cleansing Balm. This luxurious silky balm transforms into a milky oil on contact with skin, effortlessly dissolving even waterproof makeup and sunscreen. Enriched with French Red Vine extract — rich in antioxidants — it protects against free radical damage while deeply nourishing your skin barrier.",
+    "ingredients": ["French Red Vine Extract", "Jojoba Oil", "Vitamin E", "Shea Butter"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1_7de911ed-11a3-4375-95bc-5bbd119008bd.jpg?v=1770633432",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/5_e36fc230-8b82-4264-8290-288b09662b42.jpg?v=1770633461",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/6_d239a329-20e2-4787-9ab6-afa66ac42a75.jpg?v=1770633475"
+    ],
+    "rating": 4.7,
+    "reviewCount": 3240
+  },
+  {
+    "id": "2",
+    "slug": "10-vitamin-c-face-serum-roll-on",
+    "title": "10% Vitamin C Face Serum Roll-On",
+    "price": 695,
+    "mrp": 695,
+    "category": "Skin",
+    "tags": ["Vitamin C", "Brightening", "Bestseller"],
+    "shortDesc": "Mess-free roll-on serum with 10% vitamin C for visibly brighter, even-toned skin in 4 weeks.",
+    "description": "The first Vitamin C serum in a roll-on format — no fuss, no oxidation. Stable 10% vitamin C is protected in an airtight roller that delivers the perfect dose every time. Targets dark spots, dullness, and uneven skin tone while boosting collagen production for firmer, younger-looking skin.",
+    "ingredients": ["10% Vitamin C", "Hyaluronic Acid", "Niacinamide", "Ferulic Acid"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1.1.WB.jpg?v=1773923714",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/2.Summary.jpg?v=1773923727",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/3.-All-Skin-Types_dfc3ffc5-8805-4aff-be7f-b09509c0e946.jpg?v=1773923654"
+    ],
+    "rating": 4.8,
+    "reviewCount": 5120
+  },
+  {
+    "id": "3",
+    "slug": "25-aha-2-bha-5-pha-peeling-solution",
+    "title": "25% AHA + 2% BHA + 5% PHA Peeling Solution",
+    "price": 899,
+    "mrp": 945,
+    "category": "Skin",
+    "tags": ["Peeling Solution", "Exfoliation", "Tan Removal"],
+    "shortDesc": "At-home facial-grade exfoliation. Removes tan, unclogs pores, and fades acne scars in 10 minutes.",
+    "description": "A professional-strength chemical exfoliant combining 25% AHA (glycolic + lactic), 2% BHA (salicylic acid), and 5% PHA for multi-layer exfoliation. Removes dead skin cells, tan, and post-acne marks while the PHAs gently hydrate and strengthen the barrier. Not for sensitive or dry skin.",
+    "ingredients": ["25% AHA (Glycolic + Lactic)", "2% BHA (Salicylic Acid)", "5% PHA", "Aloe Vera"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1_d86b5389-3f46-44bb-b22f-afb9b91b273c.jpg?v=1767019314",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/2._Tan_Removal_For_Face_Body_60ml.jpg?v=1767019304",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/4_0fc22d35-4d56-4fb3-87b8-e71d491d4f9d.jpg?v=1769519561"
+    ],
+    "rating": 4.6,
+    "reviewCount": 8740
+  },
+  {
+    "id": "4",
+    "slug": "australian-tea-tree-anti-dandruff-shampoo",
+    "title": "Australian Tea Tree Anti-Dandruff Shampoo",
+    "price": 395,
+    "mrp": 395,
+    "category": "Hair",
+    "tags": ["Anti-Dandruff", "Tea Tree", "Cool Menthol"],
+    "shortDesc": "Clinically proven to reduce dandruff without drying hair. Cooling menthol relieves scalp itch instantly.",
+    "description": "Powered by Australian Tea Tree Oil and cool menthol, this non-drying anti-dandruff shampoo targets flakes and scalp irritation at the root. Clinically proven to reduce dandruff by 90% in 4 weeks — without stripping natural moisture or causing dryness.",
+    "ingredients": ["Australian Tea Tree Oil", "Menthol", "Piroctone Olamine", "Panthenol"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1_32.jpg?v=1773052516",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1.1._White_background.jpg?v=1773823017",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/2.ReducesDandruffWithoutDryingHair_cf6ef133-546e-43bf-a030-887eb69d3e4f.jpg?v=1773819098"
+    ],
+    "rating": 4.5,
+    "reviewCount": 6320
+  },
+  {
+    "id": "5",
+    "slug": "korean-rice-water-collagen-shampoo-conditioner-combo",
+    "title": "Korean Rice Water & Collagen Damage Repair Combo",
+    "price": 549,
+    "mrp": 700,
+    "category": "Hair",
+    "tags": ["Damage Repair", "Rice Water", "Collagen", "Combo"],
+    "shortDesc": "K-beauty inspired shampoo + conditioner combo that repairs damage, reduces breakage, and adds shine.",
+    "description": "Inspired by the K-beauty secret of rice water, this shampoo and conditioner duo is powered by hydrolysed rice protein and marine collagen. Penetrates deep into the hair shaft to repair damage from heat and chemical treatments, reducing breakage by up to 97%.",
+    "ingredients": ["Korean Rice Water", "Marine Collagen", "Hydrolysed Keratin", "Argan Oil"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/1_27a5c879-1c3f-49da-9011-6565f51fa7ec.jpg?v=1772022974",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/2.BrightensSkin_Detans_dfa08283-651f-4821-b3bf-dccf58c8ac78.jpg?v=1772022988",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/3.DeeplyNourishedHair_57157e43-a0ac-4b68-8529-c9a7fea3f91a.jpg?v=1772023002"
+    ],
+    "rating": 4.7,
+    "reviewCount": 4190
+  },
+  {
+    "id": "6",
+    "slug": "matte-me-up-liquid-lipstick",
+    "title": "Matte Me Up! Liquid Lipstick",
+    "price": 299,
+    "mrp": 495,
+    "category": "Makeup",
+    "tags": ["Liquid Lipstick", "Matte", "Long-Lasting"],
+    "shortDesc": "Rich, pigmented matte finish that lasts 12 hours. Feather-light on lips — doesn't crack or dry out.",
+    "description": "Ultra-light matte liquid lipstick with rich, vibrant one-swipe colour payoff. The innovative formula stays matte all day without the dreaded dry, flaky feeling. Available in 25+ shades from nudes to deep reds.",
+    "ingredients": ["Vitamin E", "Jojoba Esters", "Castor Oil", "Dimethicone"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/16redrevenge_1080x1080_1_feee2dd2-2f59-4dda-9a32-964fb0526de3.jpg?v=1775038072",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/14sizlingmagenta_1080x1080_1_53bd324f-4854-4937-9bcf-f0ce0d9e21f1.jpg?v=1775038072",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/18DARKSEDUCTION_1080x1080_1_74b94c81-d19f-4fa1-a82f-f6b56c4238f9.jpg?v=1771421874"
+    ],
+    "rating": 4.6,
+    "reviewCount": 12400
+  },
+  {
+    "id": "7",
+    "slug": "the-french-collection-liquid-lipstick",
+    "title": "The French Collection Liquid Lipstick",
+    "price": 499,
+    "mrp": 895,
+    "category": "Makeup",
+    "tags": ["French Collection", "Liquid Lipstick", "Crème Matte"],
+    "shortDesc": "Parisian-inspired crème matte lipstick. Lightweight, moisturising, and buildable — wears for 8+ hours.",
+    "description": "Fall in love with our Oh So Crème! Matte Liquid Lipstick from The French Collection. Swipe on rich, vibrant colour that lasts all day while locking in moisture. The unique crème-matte formula feels weightless and never settles into fine lines.",
+    "ingredients": ["Vitamin E", "Beeswax", "Shea Butter", "Castor Oil"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/01_Nude_elegance_04._texture_with_strip.jpg?v=1755176036",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/01_Nude_elegance_05._lip_closeups.jpg?v=1755176037",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/02_rose_allure_04._texture_w_strip.jpg?v=1755176037"
+    ],
+    "rating": 4.8,
+    "reviewCount": 3780
+  },
+  {
+    "id": "8",
+    "slug": "oh-the-drama-eyeliner",
+    "title": "OH THE DRAMA! Black Scandal Eyeliner",
+    "price": 295,
+    "mrp": 295,
+    "category": "Makeup",
+    "tags": ["Eyeliner", "Intense Black", "Argan Oil"],
+    "shortDesc": "Intense matte black eyeliner infused with argan oil. Glides on effortlessly — smudge-proof for 24 hours.",
+    "description": "Make a statement with our OH THE DRAMA! Black Scandal Eyeliner. An intense matte black that's as bold as your attitude. Infused with argan oil, it glides on smoothly and stays put for up to 24 hours without smudging, fading, or flaking.",
+    "ingredients": ["Argan Oil", "Vitamin E", "Aqua", "Carbon Black"],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/Black-Scandal-Eyeliner-Listing-Images-1080x1080-for-website_38b8a79a-94f8-4025-b76d-a71dfea65c76.jpg?v=1761916057",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/Black-Scandal-Eyeliner-Listing-I_1.png?v=1762764223",
+      "https://cdn.shopify.com/s/files/1/0620/1629/1045/files/Black-Scandal-Eyeliner-Listing-I_2.png?v=1762764225"
+    ],
+    "rating": 4.7,
+    "reviewCount": 9870
+  }
+]
